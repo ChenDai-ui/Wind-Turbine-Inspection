@@ -1,0 +1,7 @@
+path: ../data/external_test
+train: images
+val: images  # 告诉 YOLO 在这个文件夹运行验证
+test: images
+
+nc: 3
+names: ['crack', 'damage', 'erosion']

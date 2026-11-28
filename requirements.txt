@@ -1,0 +1,11 @@
+numpy
+opencv-python
+matplotlib
+seaborn
+tqdm
+scikit-learn
+PyYAML
+torch
+torchvision
+ultralytics
+roboflow

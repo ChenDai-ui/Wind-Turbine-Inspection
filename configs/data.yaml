@@ -1,0 +1,19 @@
+# Dataset path is relative to this YAML file, so it works from any checkout location.
+path: ../data/processed
+
+# 训练、验证和测试子集路径（相对于上面的 path）
+train: train/images
+val: valid/images
+test: test/images
+
+# 类别定义（对应你 Analytics 中的 3 个类别）
+nc: 3
+names: ['crack', 'damage', 'erosion']
+
+# 数据集元数据
+roboflow:
+  license: CC BY 4.0
+  project: wind-turbine-defect-detection-rtbkh
+  url: https://universe.roboflow.com/chester-v9fpr/wind-turbine-defect-detection-rtbkh/dataset/1
+  version: 1
+  workspace: chester-v9fpr

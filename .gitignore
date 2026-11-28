@@ -1,0 +1,21 @@
+# Local data, caches, and raw documents
+data/
+*.cache
+*.pdf
+*.PDF
+
+# Model weights and experiment outputs (large and reproducible)
+models/
+results/
+runs/
+
+# Local/editor/OS files and Python environments
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
